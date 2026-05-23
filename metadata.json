@@ -1,0 +1,6 @@
+{
+  "name": "BW Mobile Wallets",
+  "description": "A one-stop-shop shortcut app for Botswana mobile wallets (Smega, Orange Money, MyZaka).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
